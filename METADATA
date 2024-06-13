@@ -1,0 +1,16 @@
+name: "AndroidX Compose Compiler plugin"
+description: "Contains the Kotlin compiler plugin for Compose"
+third_party {
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2024
+    month: 6
+    day: 13
+  }
+  homepage: "https://kotlinlang.org/"
+  identifier {
+    type: "Archive"
+    value: "/placer/prod/home/kokoro-dedicated/build_artifacts/prod/android-studio/kotlin-verification-pipeline/verify-artifacts/release/729/20240711-053618/maven-2.0.0-release-341.zip"
+  }
+}
+

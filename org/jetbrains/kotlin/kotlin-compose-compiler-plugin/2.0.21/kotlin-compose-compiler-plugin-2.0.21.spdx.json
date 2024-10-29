@@ -2,12 +2,12 @@
   "SPDXID" : "SPDXRef-DOCUMENT",
   "spdxVersion" : "SPDX-2.3",
   "creationInfo" : {
-    "created" : "2024-07-11T13:51:47Z",
+    "created" : "2024-10-29T22:18:44Z",
     "creators" : [ "Tool: spdx-gradle-plugin", "Organization: JetBrains s.r.o." ]
   },
   "name" : "compiler-hosted",
   "dataLicense" : "CC0-1.0",
-  "documentNamespace" : "https://www.jetbrains.com/spdxdocs/c492a05e-18b2-40ea-a5c8-f643a5472dfd",
+  "documentNamespace" : "https://www.jetbrains.com/spdxdocs/d1a150a0-5f08-47da-9b7e-ce5acc5608b6",
   "packages" : [ {
     "SPDXID" : "SPDXRef-gnrtd0",
     "copyrightText" : "NOASSERTION",
@@ -18,9 +18,9 @@
     "licenseDeclared" : "NOASSERTION",
     "licenseInfoFromFiles" : [ ],
     "name" : "compiler-hosted",
-    "sourceInfo" : "git+https://github.com/JetBrains/kotlin.git@v2.0.0#compiler-hosted[:plugins:compose-compiler-plugin:temp:compiler-hosted]",
+    "sourceInfo" : "git+https://github.com/JetBrains/kotlin.git@v2.0.21#compiler-hosted[:plugins:compose-compiler-plugin:compiler-hosted]",
     "supplier" : "Organization: JetBrains s.r.o.",
-    "versionInfo" : "2.0.0"
+    "versionInfo" : "2.0.21"
   }, {
     "SPDXID" : "SPDXRef-gnrtd1",
     "copyrightText" : "NOASSERTION",
@@ -31,9 +31,9 @@
     "licenseDeclared" : "NOASSERTION",
     "licenseInfoFromFiles" : [ ],
     "name" : "kotlin-stdlib",
-    "sourceInfo" : "git+https://github.com/JetBrains/kotlin.git@v2.0.0#kotlin-stdlib[:kotlin-stdlib]",
+    "sourceInfo" : "git+https://github.com/JetBrains/kotlin.git@v2.0.21#kotlin-stdlib[:kotlin-stdlib]",
     "supplier" : "Organization: JetBrains s.r.o.",
-    "versionInfo" : "2.0.0"
+    "versionInfo" : "2.0.21"
   }, {
     "SPDXID" : "SPDXRef-gnrtd2",
     "checksums" : [ {

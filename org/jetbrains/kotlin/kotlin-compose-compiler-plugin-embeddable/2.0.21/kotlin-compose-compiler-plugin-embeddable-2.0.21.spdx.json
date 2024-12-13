@@ -2,12 +2,12 @@
   "SPDXID" : "SPDXRef-DOCUMENT",
   "spdxVersion" : "SPDX-2.3",
   "creationInfo" : {
-    "created" : "2024-07-11T13:51:47Z",
+    "created" : "2024-10-29T22:18:37Z",
     "creators" : [ "Tool: spdx-gradle-plugin", "Organization: JetBrains s.r.o." ]
   },
   "name" : "compiler",
   "dataLicense" : "CC0-1.0",
-  "documentNamespace" : "https://www.jetbrains.com/spdxdocs/911cd5bc-e66b-4dfa-8258-f254267a8762",
+  "documentNamespace" : "https://www.jetbrains.com/spdxdocs/0ea4db2d-51f0-41b4-bbbd-1774a5d610ed",
   "packages" : [ {
     "SPDXID" : "SPDXRef-gnrtd0",
     "copyrightText" : "NOASSERTION",
@@ -18,9 +18,9 @@
     "licenseDeclared" : "NOASSERTION",
     "licenseInfoFromFiles" : [ ],
     "name" : "compiler",
-    "sourceInfo" : "git+https://github.com/JetBrains/kotlin.git@v2.0.0#compiler[:plugins:compose-compiler-plugin:temp:compiler]",
+    "sourceInfo" : "git+https://github.com/JetBrains/kotlin.git@v2.0.21#compiler[:plugins:compose-compiler-plugin:compiler]",
     "supplier" : "Organization: JetBrains s.r.o.",
-    "versionInfo" : "2.0.0"
+    "versionInfo" : "2.0.21"
   } ],
   "relationships" : [ {
     "spdxElementId" : "SPDXRef-DOCUMENT",

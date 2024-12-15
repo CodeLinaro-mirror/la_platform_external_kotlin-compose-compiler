@@ -5,14 +5,14 @@ package {
 }
 
 java_import_host {
-    name: "kotlin-compose-compiler-plugin",
-    jars: ["org/jetbrains/kotlin/kotlin-compose-compiler-plugin/2.0.0/kotlin-compose-compiler-plugin-2.0.0.jar"],
+    name: "kotlin-compose-compiler-hosted",
+    jars: ["org/jetbrains/kotlin/kotlin-compose-compiler-plugin/2.0.21/kotlin-compose-compiler-plugin-2.0.21.jar"],
     sdk_version: "core_current",
 }
 
 java_import_host {
-    name: "kotlin-compose-compiler-plugin-embeddable",
-    jars: ["org/jetbrains/kotlin/kotlin-compose-compiler-plugin-embeddable/2.0.0/kotlin-compose-compiler-plugin-embeddable-2.0.0.jar"],
+    name: "kotlin-compose-compiler-embeddable",
+    jars: ["org/jetbrains/kotlin/kotlin-compose-compiler-plugin-embeddable/2.0.21/kotlin-compose-compiler-plugin-embeddable-2.0.21.jar"],
     sdk_version: "core_current",
 }
 

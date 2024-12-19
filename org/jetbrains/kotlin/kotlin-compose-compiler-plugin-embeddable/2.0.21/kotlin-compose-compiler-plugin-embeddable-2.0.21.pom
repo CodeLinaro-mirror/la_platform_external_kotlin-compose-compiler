@@ -2,10 +2,10 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.jetbrains.kotlin</groupId>
-  <artifactId>kotlin-compose-compiler-plugin</artifactId>
-  <version>2.0.0</version>
-  <name>AndroidX Compose Hosted Compiler Plugin</name>
-  <description>Contains the Kotlin compiler plugin for Compose used in Android Studio and IDEA</description>
+  <artifactId>kotlin-compose-compiler-plugin-embeddable</artifactId>
+  <version>2.0.21</version>
+  <name>Compose Compiler</name>
+  <description>Compiler plugin that enables Compose</description>
   <url>https://kotlinlang.org/</url>
   <licenses>
     <license>
@@ -28,12 +28,4 @@
     <developerConnection>scm:git:https://github.com/JetBrains/kotlin.git</developerConnection>
     <url>https://github.com/JetBrains/kotlin</url>
   </scm>
-  <dependencies>
-    <dependency>
-      <groupId>org.jetbrains.kotlin</groupId>
-      <artifactId>kotlin-stdlib</artifactId>
-      <version>2.0.0</version>
-      <scope>runtime</scope>
-    </dependency>
-  </dependencies>
 </project>

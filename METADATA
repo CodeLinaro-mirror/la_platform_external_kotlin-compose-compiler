@@ -10,7 +10,7 @@ third_party {
   homepage: "https://kotlinlang.org/"
   identifier {
     type: "Archive"
-    value: "/placer/prod/home/kokoro-dedicated/build_artifacts/prod/android-studio/kotlin-verification-pipeline/verify-artifacts/release/729/20240711-053618/maven-2.0.0-release-341.zip"
+    value: "/placer/prod/home/kokoro-dedicated/build_artifacts/prod/android-studio/kotlin-verification-pipeline/verify-artifacts/release/771/20240813-172802/maven-2.0.20-RC2-release-384.zip"
   }
 }
 
